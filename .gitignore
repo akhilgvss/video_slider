@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Models
+models/Wan-AI/
+models/ditto_global.safetensors
+models/ditto_global_style.safetensors
+models/ditto_sim2real.safetensors
+
+# Logs
+wandb/
+
+# Dataset
+Ditto-1M/
